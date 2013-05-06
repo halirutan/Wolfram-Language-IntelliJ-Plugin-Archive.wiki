@@ -16,3 +16,7 @@ I will publish more articles later including information about
 * how the lexer and parser is implemented
 * how the Mathematica documentation lookup works
 * how code completion works
+
+## _Can you explain this ...?_
+
+If you want to know a specific detail or you have a topic which should be covered just [go to this article](), add a headline and describe what you want.
