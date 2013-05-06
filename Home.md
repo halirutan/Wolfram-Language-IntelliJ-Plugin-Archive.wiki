@@ -4,7 +4,7 @@ Welcome to the development Wiki of the Mathematica plugin for IDEA. Here you wil
 
 If you just want to use the plugin you won't need all this stuff. Just download the [latest version](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/raw/master/Mathematica-IntelliJ-Plugin.jar) of the plugin and install it into your running IDEA by going to _Settings->Plugins->Install from Disk_.
 
-If you indeed want to look at the plugin code and build the plugin yourself, you have to set up the build environment. This is explained in detail in the [Developer Documentation article](Join-the-development). After reading this article you should be able to build and debug the plugin and to implement you own features.
+If you indeed want to look at the plugin code and build the plugin yourself, you have to set up the build environment. This is explained in detail in the [Developer Documentation article](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Join-the-development). After reading this article you should be able to build and debug the plugin and to implement you own features.
 
 ## Where to start
 
@@ -19,4 +19,4 @@ I will publish more articles later including information about
 
 ## _Can you explain this ...?_
 
-If you want to know a specific detail or you have a topic which should be covered just [go to this article][Wish-List], add a headline and describe what you want.
+If you want to know a specific detail or you have a topic which should be covered just [go to this article](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Wish-List), add a headline and describe what you want.
