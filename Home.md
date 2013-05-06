@@ -19,4 +19,4 @@ I will publish more articles later including information about
 
 ## _Can you explain this ...?_
 
-If you want to know a specific detail or you have a topic which should be covered just [go to this article](Wish-List), add a headline and describe what you want.
+If you want to know a specific detail or you have a topic which should be covered just [go to this article][Wish-List], add a headline and describe what you want.
