@@ -10,3 +10,4 @@ The basic highlighting which is currently implemented is purely done through the
 The plugin parses this snip and creates a parse tree.
 You can always inspect the parse tree inside IDEA by installing the *Psi Viewer* plugin and make a right click during edition *Mathematica* code and chose *Psi Viewer -> View entire file*.
 
+![Parse tree](img/parse.png)
