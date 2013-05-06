@@ -7,5 +7,6 @@ The basic highlighting which is currently implemented is purely done through the
     Block[{x=3},
       x+y
     ]
-The plugin parses this snip and creates a parse tree. You can always inspect the parse tree inside IDEA by installing the *Psi Viewer* plugin and make a right click during edition *Mathematica* code and chose *Psi Viewer -> View entire file*.
+The plugin parses this snip and creates a parse tree.
+You can always inspect the parse tree inside IDEA by installing the *Psi Viewer* plugin and make a right click during edition *Mathematica* code and chose *Psi Viewer -> View entire file*.
 
