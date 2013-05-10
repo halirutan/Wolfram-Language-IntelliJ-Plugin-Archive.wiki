@@ -8,13 +8,17 @@
 
 If you could make a distinction between the different types of local variables, that would be nice. For instance, I consider pattern local variables (`f[x_] := x`), Module/Block local variables (`Module[{x},...]`) and iterator local variables (`Table[..., {x...}]`) to be different and highlight them differently in my FE. The Workbench at present doesn't distinguish the three, but since you have all the info, it might be nice to do it
 
-## Highlighting of Slot and SlotSequence.
+## Extend the number of categories available for separate highlighting.
 
-Currently, Slot and SlotSequence use the default, fall through, highlighting. It would be nice if they could be highlighted separately, including their numbered forms, e.g. #4 or ##6.
+1. `Slot` and `SlotSequence`, including their numbered forms, e.g. `#4` or `##6`.
+2. `List` braces, Function braces, and `Part` should be separate from each other.
+3. Patterns separate from operators.
+  Ideally, this we should be able to separate Blank (`_`), and siblings, from `PatternTest`, but this may already be covered by separating them from Operators.
+4. Mathematica markup, e.g. `\[Alpha]`, etc.
 
-## List, Function Braces, and Part as separate categories.
+## Highlighting locally defined functions
 
-Currently, List braces, function braces, parentheses, and Part are all highlighted the same. It would be nice if they each had their own category, so they could be separately identifiable.
+It would be nice if a distinction could be made between ``System` `` symbols and locally defined symbols. Note, this differs somewhat from highlighting localized variables as scope is not needed. As an additional possibility, symbols from packages could be highlighted differently from both system symbols and local symbols. Ideally, this should include all packages, but limiting to packages withing the project would be sufficient.
 
 ## Edit me!
 Edit me!
