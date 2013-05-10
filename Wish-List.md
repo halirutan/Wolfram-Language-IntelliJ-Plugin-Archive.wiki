@@ -14,7 +14,7 @@ Currently, Slot and SlotSequence use the default, fall through, highlighting. It
 
 ## List, Function Braces, and Part as separate categories.
 
-Currently, List braces, function braces, and Part (x[[i]]) are all highlighted the same. It would be nice if they each had their own category, so they could be separately identifiable.
+Currently, List braces, function braces, parentheses, and Part are all highlighted the same. It would be nice if they each had their own category, so they could be separately identifiable.
 
 ## Edit me!
 Edit me!
