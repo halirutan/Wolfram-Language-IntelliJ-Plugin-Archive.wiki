@@ -2,6 +2,8 @@
 
 Welcome to the development Wiki of the Mathematica plugin for IDEA. Here you will find information which will help you to participate actively in the development of the plugin. 
 
+Furthermore, I will publish 
+
 If you just want to use the plugin you won't need all this stuff:
 
 - Download the free [Community Edition of IDEA](http://www.jetbrains.com/idea/download/index.html)

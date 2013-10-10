@@ -1,15 +1,16 @@
-You may have seen the list of currently unimplemented features in the [README.md](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/blob/master/README.md). Let's create here some more detailed information about what the features will do and how those are implemented through the IDEA API
+#Features
 
-## Sophisticated code highlighting features
+This is a list of things that should work. It is not complete and very basic things are probably not mentioned because here, I will add most recent development stuff. Therefore, for explanations about basic features, please visit the [main plugin website](http://www.halirutan.de/features). Furthermore, a very short note about improvements are kept in the [Recent change notes](http://plugins.jetbrains.com/plugin/7232?pr=)
 
-The basic highlighting which is currently implemented is purely done through the lexical scanning. With this we can recognize what a identifier, operator, numbers, strings and comments are but that's almost it. With a full parse tree we are able to much more than that. Let me explain this a bit more and consider for this the following short code
+Finally, features and bugs I'm currently working on can probably best browsed by inspecting the [commit messages](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/network) and view the differences in the files.
 
-    Block[{x=3},
-      x+y
-    ]
-The plugin parses this snip and creates a parse tree.
-You can always inspect the parse tree inside IDEA by installing the *Psi Viewer* plugin and make a right click during edition *Mathematica* code and chose *Psi Viewer -> View entire file*.
+##Feature history
 
-![Parse tree](img/parse.png)
+---
 
-too late... will continue soon.
+*Completion of localized variables (Block/Module and patterns in function definitions):* IDEA will now resolve local variables you have defined, either in constructs like 
+
+
+---
+
+*Smart completion of built-in options to functions:* Beeing with the cursor at a position where inserting `Options` to built-in functions like `Plot` makes sense, you can now press `Ctrl+Shift+Space` to complete valid `Options` for that function. Example: typing `Integrate[x,x,` and pressing smart complete `Ctrl+Shift+Space` brings instantly up a list of valid options. typing `Integrate[x,x,GC` and doing the same generates `Integrate[x,x,GenerateConditions -> `
