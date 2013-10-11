@@ -1,5 +1,3 @@
-#Features
-
 This is a list of things that should work. It is not complete and very basic things are probably not mentioned because here, I will add most recent development stuff. Therefore, for explanations about basic features, please visit the [main plugin website](http://www.halirutan.de/features). Furthermore, a very short note about improvements are kept in the [Recent change notes](http://plugins.jetbrains.com/plugin/7232?pr=)
 
 Finally, features and bugs I'm currently working on can probably best browsed by inspecting the [commit messages](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/network) and view the differences in the files.
@@ -11,7 +9,7 @@ Finally, features and bugs I'm currently working on can probably best browsed by
 *Completion and highlighting of localized variables (Block/Module and patterns in function definitions and rules):* IDEA will now resolve local variables you have defined in several constructs:
 
 - Patterns when you define functions/variables like `f[x_]:=x^2`
-- Patterns in `expr /. {a_} :> a
+- Patterns in `expr /. {a_} :> a`
 - `Module`, `Block`, `With`, `DynamicModule`
 - `Function[arg,..]` or `Function[{a1,a2},..]` (`Function[#1+#2]` no implemented yet)
 - `Table`, `Sum`, `Integrate`, `NSum`, `Plot`, `Plot3D`, `ContourPlot`, `ContourPlot3D`
