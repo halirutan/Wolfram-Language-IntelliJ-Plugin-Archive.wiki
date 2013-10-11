@@ -1,4 +1,4 @@
-This is a list of things that should work. It is not complete and very basic things are probably not mentioned because here, I will add most recent development stuff. Therefore, for explanations about basic features, please visit the [main plugin website](http://www.halirutan.de/features). Furthermore, a very short note about improvements are kept in the [Recent change notes](http://plugins.jetbrains.com/plugin/7232?pr=)
+This is a list of things that should work. The list is not complete and will contain only the most recent development stuff. Therefore, for explanations about basic features, please visit the [main plugin website](http://www.halirutan.de/features). Furthermore, a very short note about improvements are kept in the [Recent change notes](http://plugins.jetbrains.com/plugin/7232?pr=)
 
 Finally, features and bugs I'm currently working on can probably best browsed by inspecting the [commit messages](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/network) and view the differences in the files.
 
