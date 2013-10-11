@@ -8,8 +8,25 @@ Finally, features and bugs I'm currently working on can probably best browsed by
 
 ---
 
-*Completion of localized variables (Block/Module and patterns in function definitions):* IDEA will now resolve local variables you have defined, either in constructs like 
+*Completion and highlighting of localized variables (Block/Module and patterns in function definitions and rules):* IDEA will now resolve local variables you have defined in several constructs:
 
+- Patterns when you define functions/variables like `f[x_]:=x^2`
+- Patterns in `expr /. {a_} :> a
+- `Module`, `Block`, `With`, `DynamicModule`
+- `Function[arg,..]` or `Function[{a1,a2},..]` (`Function[#1+#2]` no implemented yet)
+- `Table`, `Sum`, `Integrate`, `NSum`, `Plot`, `Plot3D`, `ContourPlot`, `ContourPlot3D`
+- `Manipulate`
+- `Limit[expr, x->x0]`
+
+Note that now even more complicated things like
+
+    (head:f)[yy:Verbatim[xx_]] := {head,yy}
+
+are recognized.
+
+----
+
+*Smart completion for `Message`*: Pressing `Ctrl+Shift+Space` when you are inside `Message[]` will scan the whole file for defined messages suggest them.
 
 ---
 
