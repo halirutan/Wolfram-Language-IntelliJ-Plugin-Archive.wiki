@@ -2,7 +2,13 @@ This is a list of things that should work. The list is not complete and will con
 
 Finally, features and bugs I'm currently working on can probably best browsed by inspecting the [commit messages](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/network) and view the differences in the files.
 
-##Feature history
+##New Features and Bugfixes
+
+---
+#### May 25th 2014 (version 0.2.4)
+- Major improvements for the correct highlighting and updating of highlighting during code edits
+- Sometimes after a new plugin-version was pushed, the plugin marked files with errors all over the place, although they were correct. This should not happen anymore.
+
 
 ---
 
