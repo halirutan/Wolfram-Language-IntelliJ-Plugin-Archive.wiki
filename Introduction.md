@@ -1,18 +1,18 @@
 # Introduction
 
-* [Editing Code](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Edit-code-inside-IntelliJ-Idea)
-* [Using the Structure View](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Using-the-StructureView-to-navigate)
-* [Projects and Modules](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Projects-and-Modules)
-* []()
+* [Editing Code](Edit-code-inside-IntelliJ-Idea)
+* [Using the Structure View](Using-the-StructureView-to-navigate)
+* [Projects and Modules](Projects-and-Modules)
 * [Inspection your code for errors](Code-Inspections)
+* [Creating Code automatically](Creating-Code-Snippets)
 
-All features are directly incorporated into the IntelliJ IDE. Therefore, by familiarizing yourself with IntelliJ IDEA, you will automatically know how to use the plugin for _Mathematica_ code, because it works consistently for all programming languages. You will find a lot of documentation on [the official Jetbrains site](https://www.jetbrains.com/idea/documentation/), but to get a quick start, I suggest the following
+All features are directly incorporated into the IntelliJ IDE. Therefore, by familiarizing yourself with IntelliJ IDEA, you will automatically know how to use the plugin for Mathematica code, because it works consistently for all programming languages. You will find a lot of documentation on [the official Jetbrains site](https://www.jetbrains.com/idea/documentation/), but to get a quick start, I suggest the following
 
 * Read through the [Quick Start](https://www.jetbrains.com/help/idea/2016.2/discover-intellij-idea.html) you find in the official documentation
-* Read at least one time through the [Keymap](chrome-extension://ecnphlgnajanjnkcmbpancdjoidceilk/content/web/viewer.html?file=https%3A%2F%2Fresources.jetbrains.com%2Fassets%2Fproducts%2Fintellij-idea%2FIntelliJIDEA_ReferenceCard.pdf) ([OS X Keymap](chrome-extension://ecnphlgnajanjnkcmbpancdjoidceilk/content/web/viewer.html?file=https%3A%2F%2Fresources.jetbrains.com%2Fassets%2Fproducts%2Fintellij-idea%2FIntelliJIDEA_ReferenceCard_mac.pdf))
-* Click some minutes trough the _Tip of the Day_ dialog which shows up when you open IDEA or click on _Help → Tip of the Day_
+* Read at least one time through the [Keymap](http://www.jetbrains.com/idea/docs/IntelliJIDEA_ReferenceCard.pdf) (here the [Keymap for OS X](http://www.jetbrains.com/idea/docs/IntelliJIDEA_ReferenceCard_Mac.pdf)
+* Click some minutes trough the _Tip of the Day_ dialog which shows up when you open IDEA or click on _Help_ → _Tip of the Day_
 
-## Features of the _Mathematica_ plugin
+## Features of the *Mathematica* plugin
 
 The following is a list of features which are provided by the plugin
 * Syntax highlighting of _Mathematica_ code
@@ -29,5 +29,3 @@ The following is a list of features which are provided by the plugin
 * Smart insertion of quotes
 * Expand/shrink selection by expression structure
 * Comment/uncomment line or marked region
-
-To see how these features work inside idea, just open the slides below and read through the explanations.
