@@ -4,19 +4,19 @@ While you are typing, IDEA suggests function names automatically. When the compl
 * `Enter` inserts the item on top of the list and afterward the cursor is directly behind the word (`Ctrl`+`.` does the same)
 * `Ctrl`+`Shift`+`Enter` inserts the item on top of the list but if it is a function, it adds brackets and puts the cursor in the middle:
 
-[[Doc/img/01smartcompl.gif]]
+[[img/01smartcompl.gif]]
 
 As soon as the completion window pops up, you can always use the arrow keys to navigate inside this list and selecting another choice. Pressing `Space` inside the selection list inserts the item and puts a space behind it. Remember that you can always look up the documentation with `Ctrl`+`Q` (`Ctrl`+`j` on OS X), even for autocompletion items inside the pop-up.
 
 You can always call the completion pop up with `Ctrl`+`Space`, even in the middle of a word. A nice feature is that you can use `Tab` to replace the rest of the word with the current selection:
 
-[[Doc/img/01complTab.gif]]
+[[img/01complTab.gif]]
 
 ## Documentation lookup
 
 With `Ctrl`+`Q` (`Ctrl`+`j` on OS X) you can get documentation of all built-in _Mathematica_ functions. Shown are the html/MathML styled usage, Attributes, and Options. Additionally, you can click the link to navigate to the online reference page of Wolfram. For the _Mathematica_ function `Compile` this looks for instance as follows
 
-[[Doc/img/02docIdea.png]]
+[[img/02docIdea.png]]
 
 If a symbol has no online reference page, you automatically search the online Wolfram site for the symbol name and context. The documentation even works on operators (other than the most basic ones like `+`). Try for instance calling the documentation when you are at /@ or =!=.
 
@@ -24,11 +24,11 @@ If a symbol has no online reference page, you automatically search the online Wo
 
 Inserting any kind of brace automatically adds a matching closing brace, which keeps your brace balance correct from the start. Many people love to close their braces manually, but this is not a problem. If you are in front of a closing brace and close this brace again, no additional brace is inserted. Instead, the cursor jumps over the closing brace:
 
-[[Doc/img/03braces1.gif]]
+[[img/03braces1.gif]]
 
 On the other hand, when your braces are not balanced, and a closing brace would be required, then an additional brace is indeed inserted. Consider this example: f[g[x]`.` Go behind the "`x`" and press a closing ] twice and see what happens:
 
-[[Doc/img/03braces2.gif]]
+[[img/03braces2.gif]]
 
 Matching braces are highlighted when you move around in code. Additionally, when you try to highlight a closing brace where the opening one is outside the editor window, the line containing the opening brace is shown on top of the editor window.
 
@@ -36,7 +36,7 @@ Matching braces are highlighted when you move around in code. Additionally, when
 
 With `Ctrl`+`/` you can comment or uncomment lines or selected blocks. Additionally, `Ctrl`+`Shift`+`/` lets you comment a selected text region:
 
-[[Doc/img/04comment.gif]]
+[[img/04comment.gif]]
 
 Note that if you just want to start a new comment, even in the middle of a line of code, you have to use `Ctrl`+`Shift`+`/`.
 
@@ -44,7 +44,7 @@ Note that if you just want to start a new comment, even in the middle of a line 
 
 In addition to the usual selection of text with `Shift` and the arrow keys, you can expand the current selection by pressing `Ctrl`+`W`. This function selects step after step surrounding expression by walking up the _Mathematica_ structure. Shrinking the selection works the same way with `Ctrl`+`Shift`+`W`:
 
-[[Doc/img/05selection.gif]]
+[[img/05selection.gif]]
 
 ## Smart Enter aka _Complete Expression_
 
