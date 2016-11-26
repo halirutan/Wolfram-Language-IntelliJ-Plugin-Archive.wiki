@@ -1,5 +1,4 @@
 - [Home](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki)
-- [Getting Started](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Getting-Started)
 - [Documentation](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Introduction)
   - [Editing Code](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Edit-code-inside-IntelliJ-Idea)
   - [Using the Structure View](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Using-the-StructureView-to-navigate)
