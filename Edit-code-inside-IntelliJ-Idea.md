@@ -58,7 +58,7 @@ Smart Enter aka _Complete Expression_ will try to finish the expression you are 
 ```mathematica
 Module[{a = 1, b = 3, c = 5},
   a = 3;
-  b=a
+  b = a
 ]
 ```
 
