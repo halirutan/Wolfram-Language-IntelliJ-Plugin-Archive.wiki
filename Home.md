@@ -1,5 +1,4 @@
 [[img/Logo.png]]
-## Mathematica Plugin for IntelliJ IDEA
 
 The Mathematica Plugin for IDEA is a plugin for almost all [IntelliJ-based IDEs](https://www.jetbrains.com/idea/), which turns them into a powerful development tool for the [Wolfram Language](http://www.wolfram.com/language/) (aka Mathematica code). The plugin and the [Community Edition of IDEA](https://www.jetbrains.com/idea/download)  are open-source and therefore you can use everything completely free of charge.
 
