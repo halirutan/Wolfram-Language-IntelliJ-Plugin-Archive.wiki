@@ -1,7 +1,10 @@
 # Introduction
 
-* [Editing Code](Editing.md)
-* [Inspection your code for errors](Inspections.md)
+* [Editing Code](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Edit-code-inside-IntelliJ-Idea)
+* [Using the Structure View](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Using-the-StructureView-to-navigate)
+* [Projects and Modules](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Projects-and-Modules)
+* []()
+* [Inspection your code for errors](Code-Inspections)
 
 All features are directly incorporated into the IntelliJ IDE. Therefore, by familiarizing yourself with IntelliJ IDEA, you will automatically know how to use the plugin for _Mathematica_ code, because it works consistently for all programming languages. You will find a lot of documentation on [the official Jetbrains site](https://www.jetbrains.com/idea/documentation/), but to get a quick start, I suggest the following
 
