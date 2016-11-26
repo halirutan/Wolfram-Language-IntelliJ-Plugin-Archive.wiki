@@ -3,3 +3,8 @@
 - [Documentation](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Introduction)
   - [Editing Code](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Edit-code-inside-IntelliJ-Idea)
   - [Using the Structure View](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Using-the-StructureView-to-navigate)
+  - [Projects and Modules](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Projects-and-Modules)
+  - [Code Inspections](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Code-Inspections)
+  - [Creating Code Snippets](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Creating-Code-Snippets)
+- [Development](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Development)
+  - [Cross File Autocompletion](https://github.com/halirutan/Mathematica-IntelliJ-Plugin/wiki/Creating-cross-file-autocompletion)
