@@ -1,5 +1,3 @@
-# Cross-file autocompletion
-
 A logic that lets you autocomplete symbols that were defined in a different file/package than the one you are currently editing. Since analyzing files and extracting symbols that are exported is a time-consuming task, this cannot be done on each invocation of an autocompletion. Therefore, files are indexed with a so-called [FileBasedIndex](https://github.com/JetBrains/intellij-community/blob/33b0ac3a029845f9c20f7f5967c03b31b24f3b4b/platform/indexing-api/src/com/intellij/util/indexing/FileBasedIndex.java#L45-L45). The index is stored in an optimized way and as long as files are not touched can be retrieved without re-indexing the files again.
 
 Several things need to be clarified to build a consistent set-up:
