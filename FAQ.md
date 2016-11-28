@@ -9,3 +9,5 @@
 * **Can I debug my code?** Unfortunately not. Like building the package documentation, there is no documentation available how Wolfram Workbench does this. Most of the implementation details are hidden.
 
 * **Who are the developers?** Unfortunately, it's currently only [me](https://github.com/halirutan), but I receive a lot of help from people like [szhorvat](https://github.com/szhorvat), [kubaPod](https://github.com/kubaPod), [rsmenon](https://github.com/rsmenon) and other people who discuss features or tag issues.
+
+* **How large is the code base?** As of November 2016, the plugin contains about 13000 lines of Java code without comments and empty lines. One of the hardest parts was to implement a working parser for the language that is necessary to provide most of the fancy features. Beside this, creating good color schemes, designing icons, extracting symbol information and usage messages from Mathematica and understanding the IDEA API takes nearly as much time.
