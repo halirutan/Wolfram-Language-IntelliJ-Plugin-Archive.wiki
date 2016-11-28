@@ -1,4 +1,6 @@
 - [Home](Home)
+- [Latest News](Latest-News)
+- [FAQ](FAQ)
 - [Documentation](Documentation)
   - [General Introduction](General-Introduction)
   - [Editing Code](Edit-code-inside-IntelliJ-Idea)
