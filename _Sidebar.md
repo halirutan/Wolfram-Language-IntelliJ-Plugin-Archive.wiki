@@ -1,5 +1,6 @@
 - [Home](Home)
 - [Documentation](Documentation)
+  - [General Introduction](General-Introduction)
   - [Editing Code](Edit-code-inside-IntelliJ-Idea)
   - [Using the Structure View](Using-the-StructureView-to-navigate)
   - [Projects and Modules](Projects-and-Modules)
