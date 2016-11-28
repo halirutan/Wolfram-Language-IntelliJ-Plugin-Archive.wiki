@@ -1,6 +1,6 @@
 * **Is there a plan for the development?** Yes. We have [a Trello board](https://trello.com/b/qnblZBJi/mathematica-intellij-idea-plugin-roadmap) where we collect ideas. There, you can vote for features or create your own.
 
-* **Can I deploy my package?** Basically yes. Yes, because deploying a package is often not more than creating a `.zip` file from your package sources that users can extract their `Applications` directory. You can easily create an *Artifact* in IDEA that does this within seconds. What we will work on is a way to incorporate `PacletInfo.m` files that are used in newer versions of *Mathematica* to distribute packages. With this, automatic deployment, versioning and installation will be possible, but we need some more time to figure out the details.
+* **Can I deploy my package?** Basically yes. Yes, because deploying a package is often not more than creating a `.zip` file from your package sources that users can extract their `Applications` directory. You can easily create an *Artifact* in IDEA that does this within seconds. What we will work on is a way to incorporate `PacletInfo.m` files that are used in newer versions of *Mathematica* to distribute packages. With this, automatic deployment, versioning, and installation will be possible, but we need some more time to figure out the details.
 
 * **Can I run my code inside IDEA?** No. What we will implement is a way to start your packages in *Mathematica* from within IDEA like the Wolfram Workbench does it.
 
@@ -8,4 +8,4 @@
 
 * **Can I debug my code?** Unfortunately not. Like building the package documentation, there is no documentation available how Wolfram Workbench does this. Most of the implementation details are hidden.
 
-* **Who are the developers?** Unfortunately, it's currently only [me](https://github.com/halirutan), but I receive a lot of help from people like [szhorvat](https://github.com/szhorvat), [kubaPod](https://github.com/kubaPod) or [rsmenon](https://github.com/rsmenon) who discuss features or tag issues.
+* **Who are the developers?** Unfortunately, it's currently only [me](https://github.com/halirutan), but I receive a lot of help from people like [szhorvat](https://github.com/szhorvat), [kubaPod](https://github.com/kubaPod), [rsmenon](https://github.com/rsmenon) and other people who discuss features or tag issues.
