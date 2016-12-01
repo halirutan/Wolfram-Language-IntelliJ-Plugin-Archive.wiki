@@ -19,7 +19,7 @@ There are two ways to select the version you are developing for and both can be 
 
 # Missing comma or semicolon
 
-Missing commas can lead to very surprising behavior because *Mathematica* treats expressions that are separated by whitespace as multiplication. In long expression that are broken into several lines, this can be a hard to spot error. Consider the following code
+Missing commas can lead to very surprising behavior because *Mathematica* treats expressions that are separated by whitespace as multiplication. In long expressions that are broken into several lines, this can be a hard to spot an error. Consider the following code
 
 ```mathematica
 Join[
@@ -31,3 +31,9 @@ Join[
 This is completely correct code but it leads to the result `{1, 4, 9, 16, 25, 36, 49}` which is clearly not intended here. The reason is that the line break with the missing comma is interpreted as multiplication of the two lists. Now consider that for instance in a `Module` with a very long list of variables this leads to hard to find bugs. IDEA will help you out by annotating such places
 
 [[img/insp_comma.png]]
+
+The same issue can happen with missing semicolons resulting in unwanted multiplication of expressions. IDEA will warn you about those issues as well. Note that the small indicators on the right side where the scrollbar is point to places where errors and possible bugs were found
+
+[[img/insp_semicolon.png]]
+
+Finally, in package code some user prefer to make a semicolon after each definition others don't. Most of the users although will mix both styles together. IDEA has a separate inspection that indicates missing semicolons at file scope that helps you to put semicolons consistently if you prefer that.
