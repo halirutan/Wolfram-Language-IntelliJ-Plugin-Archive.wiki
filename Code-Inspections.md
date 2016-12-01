@@ -5,3 +5,5 @@
 # Language version inspection
 
 If you develop *Mathematica* code, you might not have the latest version available or, which is more likely, you try to keep some backward compatibility with former versions of *Mathematica*. The *language version inspections* will help you by flagging functions and constructs that are not yet available in the *Mathematica* version you are developing for. 
+
+[[[img/insp_ass1.png]]](img/insp_ass1.png)
