@@ -1,4 +1,4 @@
-#Proposal to put Wolfram Workbench Eclipse plugin sources on GitHub
+#Request to put Wolfram Workbench Eclipse plugin sources on GitHub
 
 In 2016, Wolfram took a big step from the user's perspective and made the [Wolfram Workbench][1] freely available. Until then, the IDE for creating full-fledged Mathematica packages was only available to Premier users. Keeping the primary development tool private was an awful decision in the first place if Wolfram's goal is to spread the programming language, make it wider applicable and support developers to write packages.
 
