@@ -1,6 +1,8 @@
 #Request to put Wolfram Workbench Eclipse plugin sources on GitHub
 
-In 2016, Wolfram took a big step from the user's perspective and made the [Wolfram Workbench][1] freely available. Until then, the IDE for creating full-fledged Mathematica packages was only available to Premier users. Keeping the primary development tool private was an awful decision in the first place if Wolfram's goal is to spread the programming language, make it wider applicable and support developers to write packages.
+In 2016, Wolfram took a big step from the user's perspective and made the [Wolfram Workbench][1] freely available. Until then, the IDE for creating full-fledged Mathematica packages was only available to Premier users. Making the primary development tool freely available was one of Wolfram's great decisions because it helps to spread the language, making it more widely applicable, and it supports the people who write packages.
+
+Keeping the primary development tool private was an awful decision in the first place if Wolfram's goal is to spread the programming language, make it wider applicable and support developers to write packages.
 
 With Workbench freely available, why would it be vastly beneficial to have access to its sources? Because it is a great resource for developers to learn how to use advanced technologies like `JLink`, to see how it can be used to interact with Mathematica. One recent similar example was the publication of [GitLink][2] generously donated by John Fultz. Inspecting his code gave us so many ideas, especially how to extend the argument completion for Mathematica.
 
