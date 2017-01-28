@@ -12,3 +12,4 @@
   - [Cross File Autocompletion](Creating-cross-file-autocompletion)
   - [A better Project Layout](A-better-Project-Layout)
   - [Testing Features](Testing-Features)
+- [Free WB](Make-WB-Open)
