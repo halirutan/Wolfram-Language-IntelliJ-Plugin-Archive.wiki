@@ -1,4 +1,5 @@
 * [Editing Code](Edit-code-inside-IntelliJ-Idea)
+  - [Code Completion](Code-Completion)
 * [Using the Structure View](Using-the-StructureView-to-navigate)
 * [Projects and Modules](Projects-and-Modules)
 * [Inspection your code for errors](Code-Inspections)
