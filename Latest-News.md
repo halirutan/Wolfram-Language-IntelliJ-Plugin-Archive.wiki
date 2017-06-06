@@ -1,3 +1,6 @@
+* **06/06/2017:** Code folding based on comment sections like `(* ::Section:: *)` and other enhancements for working with comments.
+* **04/06/2017:** Improved "Surround With" when no code was selected. The engine makes a meaningful guess now about what the user might want to surround. This helps extremely when you want to surround whole functions or lists.
+* **15/05/2017:** Complete reworking of the parsing and handling of comments. Now, built-in function completion inside comments works.
 * **30/11/2016:** In addition to in-place renaming of functions, their arguments, and variables of `Module`, `Block`, `Table`, ... in the new version even usage messages of functions are handled correctly
 [[[img/usageMessageRename.gif]]](img/usageMessageRename.gif)
 
