@@ -5,6 +5,7 @@
   - [General Introduction](General-Introduction)
   - [Editing Code](Edit-code-inside-IntelliJ-Idea)
     - [Code Completion](Code-Completion)
+    - [Code Comments](Code-Comments)
   - [Using the Structure View](Using-the-StructureView-to-navigate)
   - [Projects and Modules](Projects-and-Modules)
   - [Code Inspections](Code-Inspections)
