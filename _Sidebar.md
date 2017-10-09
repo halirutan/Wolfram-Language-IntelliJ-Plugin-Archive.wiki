@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Latest News](Latest-News)
 - [FAQ](FAQ)
+- [Feature Overview](Feature-Overview)
 - [Documentation](Documentation)
   - [General Introduction](General-Introduction)
   - [Editing Code](Edit-code-inside-IntelliJ-Idea)
