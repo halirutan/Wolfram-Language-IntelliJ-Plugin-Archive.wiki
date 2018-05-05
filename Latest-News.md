@@ -1,3 +1,4 @@
+* **05/05/2018** The new version 3.0 is in preparation which contains a rewrite of much of the core functionality. It will contain completion and navigation across modules and other Mathematica package. There are many new features and bug fixes.
 * **06/06/2017:** Code folding based on comment sections like `(* ::Section:: *)` and other enhancements for working with comments.
 * **04/06/2017:** Improved "Surround With" when no code was selected. The engine makes a meaningful guess now about what the user might want to surround. This helps extremely when you want to surround whole functions or lists.
 * **15/05/2017:** Complete reworking of the parsing and handling of comments. Now, built-in function completion inside comments works.
