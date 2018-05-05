@@ -1,0 +1,1 @@
+Beside simple typing `(* this is a comments *)`, the plugin gives you many additional features to work with comments. 
