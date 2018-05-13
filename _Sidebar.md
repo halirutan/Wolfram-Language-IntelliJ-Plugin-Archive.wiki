@@ -2,6 +2,7 @@
 - [Latest News](Latest-News)
 - [FAQ](FAQ)
 - [Feature Overview](Feature-Overview)
+- [Use the latest Beta release](Beta-Release)
 - [Documentation](Documentation)
   - [General Introduction](General-Introduction)
   - [Editing Code](Edit-code-inside-IntelliJ-Idea)
